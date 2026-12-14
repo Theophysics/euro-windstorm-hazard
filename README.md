@@ -4,15 +4,11 @@ A miniature windstorm hazard model for Europe: return-period gust maps and a
 population-weighted storm loss index, built from ERA5 reanalysis
 (extended winters, October to March, 1980 to 2025).
 
-> Work in progress. Sections marked TODO are filled in as the analysis is done.
+## Status (December 2026)
 
-## Summary
-
-# Status (November 2026)
-
-Work in progress. Done: ERA5 download pipeline and storm footprint maps.
-In progress: downloading the 1980–2025 record from the Copernicus queue (about 10 hours per year),
-winter maxima and GEV return-period maps. Then: bootstrap uncertainty and the storm loss index.
+Work in progress. Done: ERA5 download pipeline (37 of 45 winters downloaded so far) and storm
+footprint maps. In progress: winter maxima and GEV return-period maps. Then: bootstrap uncertainty
+and the storm loss index.
 
 ![Storm Lothar footprint, 26 Dec 1999](figures/Lothar_fg10_1999-12-26.png)
 
